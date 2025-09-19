@@ -57,3 +57,5 @@ O arquivo `exemplo_integracao.py` gruda todas as camadas implementadas até o mo
 O Linux também possui uma implementação de SLIP, então é possível colocar ambas as implementações para conversar, como se fossem máquinas diferentes (mesmo que estejam executando no mesmo computador). Para fazer isso, execute `./exemplo_integracao.py` e siga as instruções da tela.
 
 Para adiantar o seu T5, modifique o arquivo `exemplo_integracao.py` para implementar a sua camada de aplicação, assim como você talvez já tenha feito nos Trabalhos 2 e 3.
+
+#### **Autor: Murilo de Miranda Silva** 
